@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input dan Tabel Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container"> 
+        <div class="card card-input">
+            <h1 id="header title">Input Data Mahasiswa</h1>
+            
+            <form id="data-form">
+                <div class="mb-4">
+                    <label for="input-nama">Nama Lengkap:</label>
+                    <input type="text" id="input-nama" placeholder="Masukkan Nama Lengkap" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="input-nim">NIM:</label>
+                    <input type="text" id="input-nim" placeholder="Masukkan NIM Anda" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="input-semester">SEMESTER:</label>
+                    <input type="number" id="input-semester" placeholder="Masukkan Semester" min="1" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="input-prodi">PROGRAM STUDI:</label>
+                    <select id="input-prodi" required>
+                        <option value="" disabled selected>Pilih Program Studi</option>
+                        <option value="TI">Teknik Informatika</option>
+                        <option value="SI">Sistem Informasi</option>
+                        <option value="AK">Akuntansi</option>
+                        <option value="MN">Manajemen</option>
+                    </select>
+                </div>
+
+                <div class="mb-4">
+                    <label for="input-email">EMAIL:</label>
+                    <input type="email" id="input-email" placeholder="Masukkan EMAIL Anda" required>
+                </div>
+
+                <button type="submit" id="submit-btn">KIRIM DATA</button>
+            </form>
+
+            <hr>
+
+            <h2>Informasi Submit Terakhir</h2>
+            <div id="submit-info-card" class="info-card">
+                <p>Status Submit: <span id="info-status">Belum ada data disubmit.</span></p>
+                <p>Data Tersimpan: <span id="info-data-count">0</span> Mahasiswa</p>
+                <p>Nama: <span id="info-nama">-</span></p>
+                <p>NIM: <span id="info-nim">-</span></p>
+                <p>Prodi: <span id="info-prodi">-</span></p>
+                <p>Semester: <span id="info-semester">-</span></p>
+            </div>
+        </div>
+
+        <div class="card card-info-kirim">
+             <h2>Informasi Pengiriman</h2>
+            <div class="info-card submit-flow-card">
+                <p><strong>Apa yang Terjadi saat Anda klik "KIRIM DATA":</strong></p>
+                <ul>
+                    <li>✅ Data ditampilkan di Console</li>
+                    <li>✅ Data disimpan di Array</li>
+                    <li>✅ Jumlah data di-update</li>
+                    <li>✅ Form akan kosong kembali</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card table-container">
+        <h2>Tabel Data Mahasiswa</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>NAMA</th>
+                    <th>INFO</th>
+                </tr>
+            </thead>
+            <tbody id="tabel-mahasiswa-body">
+                </tbody>
+        </table>
+    </div>
+    
+    <script src="soal1.js"></script>
+</body>
+</html>
